@@ -312,6 +312,52 @@
     .accordion li.open .accordion-body { display: block; }
     .acc-speaker-link { color: var(--accent); text-decoration: none; }
     .acc-speaker-link:hover { text-decoration: underline; }
+
+    .participant-list {
+      columns: 2;
+      column-gap: 2.5rem;
+      padding-left: 1.25rem;
+    }
+    .participant-list li { break-inside: avoid; margin-bottom: 0.25rem; }
+
+    .room-list {
+      list-style: none;
+      padding-left: 0;
+      margin: 0.75rem 0 1.25rem;
+    }
+    .room-list li {
+      padding: 0.35rem 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    .room-list li:last-child { border-bottom: none; }
+    .room-label {
+      display: inline-block;
+      min-width: 4.5rem;
+      font-family: var(--sans);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+
+    .disclosure {
+      margin: 0.5rem 0 1rem;
+    }
+    .disclosure summary {
+      cursor: pointer;
+      font-family: var(--sans);
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--accent);
+      padding: 0.35rem 0;
+      width: fit-content;
+    }
+    .disclosure summary:hover { text-decoration: underline; }
+    .disclosure[open] summary { margin-bottom: 0.5rem; }
+
+    @media (max-width: 620px) {
+      .participant-list { columns: 1; }
+    }
   </style>
 </head>
 <body>
@@ -330,6 +376,7 @@
   <nav>
     <ul>
       <li><a href="#overview">Overview</a></li>
+      <li><a href="#participants">Participants</a></li>
       <li><a href="#location">Location</a></li>
       <li><a href="#lectures">Lectures</a></li>
       <li><a href="#schedule">Schedule</a></li>
@@ -352,6 +399,88 @@
     <h2>Overview</h2>
     <p>The theme of the 2027 NZMRI Summer Workshop is Combinatorics, Probability and Symmetry.</p>
     <p>This workshop features leading researchers giving lecture series on selected topics. The broad theme of the meeting is the interplay of combinatorics, probability, and symmetry. Topics covered include problems of geometric flavour with roots in analysis, probability and combinatorics, probabilistic and additive combinatorics, enumerative combinatorics, and more.</p>
+  </section>
+
+
+  <section id="participants">
+    <h2>Registered Participants</h2>
+    <details class="disclosure">
+      <summary>Show registered participants</summary>
+      <ul class="participant-list">
+      <li>Jake Anderson (University of Auckland)</li>
+      <li>Astrid an Huef (Victoria University of Wellington)</li>
+      <li>Ivan Baburin (Victoria University of Wellington)</li>
+      <li>Thomas Bailie (University of Auckland)</li>
+      <li>Merlyn Barrer (Monash University)</li>
+      <li>Scarlett Buissink (University of Auckland)</li>
+      <li>Rossella Cerrato (Victoria University of Wellington)</li>
+      <li>Matthias Chan (University of Auckland)</li>
+      <li>Tram Chau (Victoria University of Wellington)</li>
+      <li>Xinping Chen (University of Auckland)</li>
+      <li>Marston Conder (University of Auckland)</li>
+      <li>Thomas Csizmadia (University of Auckland)</li>
+      <li>Anders Christian Damgaard (University of Auckland)</li>
+      <li>Oliver Dawson (University of Canterbury)</li>
+      <li>Rasika Dilhani (Victoria University of Wellington)</li>
+      <li>Lachlan Dunn (University of New South Wales)</li>
+      <li>Alexander Elzenaar (Monash University)</li>
+      <li>Sebastião Fróes Nachtergaele (University of Canterbury)</li>
+      <li>Steven Galbraith (University of Auckland)</li>
+      <li>Rod Gover (University of Auckland)</li>
+      <li>Yiting Guo (University of Auckland)</li>
+      <li>Fallon Hendrie (Victoria University of Wellington)</li>
+      <li>Huong Hoang (Auckland University of Technology)</li>
+      <li>Shuanyang Hu (University of Auckland)</li>
+      <li>Yucheng Hua (University of Auckland)</li>
+      <li>Alessandra Iozzi (ETH Zurich)</li>
+      <li>Xiangrong Jiang (University of Auckland)</li>
+      <li>Alice Lacaze-Masmonteil (University of Auckland)</li>
+      <li>Florian Lehner (University of Auckland)</li>
+      <li>Kevan Lew (University of Auckland)</li>
+      <li>Yuxuan Li (Victoria University of Wellington)</li>
+      <li>Brandon Loh (Victoria University of Wellington)</li>
+      <li>Riccardo Lolato (University of Auckland)</li>
+      <li>Vincent Lomas (University of Canterbury)</li>
+      <li>Jake Lyons (University of Auckland)</li>
+      <li>Matthias Mandl (TU Delft)</li>
+      <li>Stephen Marsland (Victoria University of Wellington)</li>
+      <li>Gaven Martin (Massey)</li>
+      <li>John McLachlan (University of Canterbury)</li>
+      <li>Jay Mei (University of Auckland)</li>
+      <li>Daniel Melville (University of Auckland)</li>
+      <li>Viktor Ixion Meszaros (Victoria University of Wellington)</li>
+      <li>Slobodan Mitrovic (University of California, Davis)</li>
+      <li>Rajko Nenadov (University of Canterbury)</li>
+      <li>Long Nguyen (Victoria University of Wellington)</li>
+      <li>Nhat Nguyen (Victoria University of Wellington)</li>
+      <li>Eamonn O'Brien (University of Auckland)</li>
+      <li>Sebastian Petit (University of Canterbury)</li>
+      <li>Alan Reid (Rice University)</li>
+      <li>Jeroen Schillewaert (University of Auckland)</li>
+      <li>Sopanhavan Sea (Victoria University of Wellington)</li>
+      <li>Jozef Siran (Slovak University of Technology)</li>
+      <li>Matthew Slattery-Holmes (University of Otago)</li>
+      <li>Arkadii Slinko (University of Auckland)</li>
+      <li>Anchit Sood (University of Auckland)</li>
+      <li>Colin Sutherland (ex UNSW)</li>
+      <li>Melissa Tacy (University of Auckland)</li>
+      <li>Daniel Tan (University of Auckland)</li>
+      <li>Nye Taylor (UNSW)</li>
+      <li>Nivedita Tewary (Monash University)</li>
+      <li>Hoang Tran Van (Victoria University of Wellington)</li>
+      <li>Thomas Valentine (University of Canterbury)</li>
+      <li>Lander Verlinde (University of Canterbury)</li>
+      <li>Gabriel Verret (University of Auckland)</li>
+      <li>Felipe Voloch (University of Canterbury)</li>
+      <li>Jurij Volčič (University of Auckland)</li>
+      <li>Xinyue Wan (Victoria University of Wellington)</li>
+      <li>Sophia Witham (Monash University)</li>
+      <li>Miranda Xu (Monash University)</li>
+      <li>Jeffrey Yang (UNSW Sydney)</li>
+      <li>Yuan Yao (Victoria University of Wellington)</li>
+      <li>Zehua Zang (University of Auckland)</li>
+      </ul>
+    </details>
   </section>
 
   <section id="location">
@@ -458,6 +587,27 @@
   <section id="stay">
     <h2>Accommodation</h2>
     <p>Accommodation is reserved for NZ students at the nearby <a href="http://tahunabeachholidaypark.co.nz/">Tahuna Beach Holiday Park</a>.</p>
+
+    <details class="disclosure">
+      <summary>Show student room allocations</summary>
+      <ul class="room-list">
+      <li><span class="room-label">MR-1</span> Scarlett Buissink; Thomas Bailie</li>
+      <li><span class="room-label">BC3-1</span> Xinping Chen; Yiting Guo</li>
+      <li><span class="room-label">BC3-2</span> Huong Hoang; Rossella Cerrato</li>
+      <li><span class="room-label">KC4-1</span> Rasika Dilhani; Tram Chau; Xinyue Wan</li>
+      <li><span class="room-label">KC4-2</span> Hoang Tran Van; Long Nguyen; Nhat Nguyen</li>
+      <li><span class="room-label">BC4-1</span> Lachlan Dunn; Nye Taylor; Jeffrey Yang</li>
+      <li><span class="room-label">BC4-2</span> Brandon Loh; Viktor Ixion Meszaros; Yuxuan Li</li>
+      <li><span class="room-label">BC4-3</span> Jake Anderson; Matthias Chan; Yucheng Hua</li>
+      <li><span class="room-label">BC4-4</span> Ivan Baburin; Sopanhavan Sea; Anchit Sood</li>
+      <li><span class="room-label">BC4-5</span> Shuanyang Hu; Thomas Csizmadia; Daniel Melville</li>
+      <li><span class="room-label">BC4-6</span> Jake Lyons; Jay Mei; Kevan Lew</li>
+      <li><span class="room-label">BC6-1</span> Daniel Tan; Fallon Hendrie; Xiangrong Jiang</li>
+      <li><span class="room-label">BC6-2</span> Anders Christian Damgaard; Riccardo Lolato; Vincent Lomas</li>
+      <li><span class="room-label">BC6-3</span> John McLachlan; Oliver Dawson; Thomas Valentine</li>
+      <li><span class="room-label">BC6-4</span> Lander Verlinde; Sebastian Petit; Sebastião Fróes Nachtergaele</li>
+      </ul>
+    </details>
     <p>All other participants must arrange their own accommodation bookings. Some nearby options:</p>
     <ul>
       <li><a href="https://www.arcadianelson.co.nz/">Arcadia Motel</a></li>
@@ -476,6 +626,7 @@
 
     <h3>NZ-based students</h3>
     <p>We will cover the cost of <strong>accommodation and catering</strong> for all NZ-based student participants.</p>
+    <!-- Kalman Summer Scholarship material hidden after application deadline.
     <p>Students at NZ universities are <strong>encouraged to apply for a Kalman Summer Scholarship</strong> to assist their participation at this workshop. The Kalman Summer Scholarships were established from a generous bequest in support of New Zealand mathematics from the late John Kalman, a former professor at the University of Auckland.</p>
     <p>Four or five scholarships will be awarded to help cover costs of travel and incidental expenses (on top of accommodation and catered meals).</p>
     <p>Applicants must:</p>
@@ -486,6 +637,7 @@
     </ul>
     <p>Applications should be sent by email to the NZMRI Secretary, Prof. Rod Gover (<a href="mailto:r.gover@auckland.ac.nz">r.gover@auckland.ac.nz</a>), by <strong>15th November 2026</strong>.</p>
     <p>Scholarship recipients will be expected to submit a short report by mid-February 2027 describing what they gained from the workshop.</p>
+    -->
 
     <h3>NZ-based academics</h3>
     <p>We will provide some support for NZ-based academics to attend. Cost of catering is covered for participants and families. We will make a contribution of at most $500 to accommodation costs. You must provide a GST receipt for your accommodation charges.</p>
@@ -597,11 +749,14 @@
           <h3>Support for students</h3>
           <div class="info-panel">
             We will cover the cost of accommodation and catering for all NZ-based student participants.
+            <!-- Kalman Summer Scholarship material hidden after application deadline.
             You are encouraged to apply for a <strong>Kalman Summer Scholarship</strong> to assist your participation.
             The Kalman Summer Scholarships were established from a generous bequest in support of New Zealand
             mathematics from the late John Kalman, a former professor at the University of Auckland.
+            -->
           </div>
 
+          <!-- Kalman Summer Scholarship application field hidden after application deadline.
           <div class="field">
             <label class="lbl">Do you plan to apply for a Kalman Summer Scholarship?</label>
             <div class="radio-row">
@@ -610,6 +765,7 @@
             </div>
             <p class="hint">If so, follow the <a href="https://nzmri2027.github.io/#support">instructions on the conference page</a>.</p>
           </div>
+          -->
         </div>
 
         <!-- Academic: accompanying participant -->
@@ -646,7 +802,7 @@
   </section>
 
   <footer>
-    <span>Last updated November 2026</span>
+    <span>Last updated December 2026</span>
     <span>&copy; NZMRI</span>
   </footer>
 
