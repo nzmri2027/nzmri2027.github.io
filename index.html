@@ -589,7 +589,7 @@
     <h2>Accommodation</h2>
     <p>Accommodation is reserved for NZ students at the nearby <a href="http://tahunabeachholidaypark.co.nz/">Tahuna Beach Holiday Park</a>.</p>
 
-    <details class="disclosure">
+    <details class="disclosure" id="room-allocations">
       <summary>Show student room allocations</summary>
       <ul class="room-list">
       <li><span class="room-label">MR-1</span> Scarlett Buissink; Thomas Bailie</li>
@@ -847,6 +847,16 @@
   }
 
   updateRegistrationStatus();
+  function openRoomAllocationsFromHash() {
+    if (window.location.hash === '#room-allocations') {
+      var details = document.getElementById('room-allocations');
+      if (details) details.open = true;
+    }
+  }
+
+  window.addEventListener('hashchange', openRoomAllocationsFromHash);
+  openRoomAllocationsFromHash();
+
 </script>
 </body>
 </html>
